@@ -66,8 +66,7 @@ tryCatch({
   add_unsafe("vignette_test")
 }, error = function(e) {
   cat("\n[Warning] Interval calculation halted with an error:\n", e$message, "\n")
-  cat("This is a known issue due to redundant 'bogus' codes in the input hierarchies.\n")
-  cat("Please refer to the explanatory document 'analysis/bogus_codes_explanation.md' for details and solutions.\n\n")
+  cat("This is a known issue due to redundant 'bogus' codes in the input hierarchies.\n\n")
 })
 
 # 7. Compile the five-way comparative utility & security analysis
